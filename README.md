@@ -1,3 +1,9 @@
+# API frozen V1 released, this repo only exists as a historical reference to various ideas. But I decided to keep things simple.
+
+Development Continues on at [aptstacks/containerkit](https://github.com/aptstacks/containerkit)
+
+
+
 # containerkit
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/aptd3v/containerkit.svg)](https://pkg.go.dev/github.com/aptd3v/containerkit)
